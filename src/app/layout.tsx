@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const inter = Inter({
@@ -32,6 +33,7 @@ export default function RootLayout({
           </nav>
         </header>
         <main>{children}</main>
+        <SpeedInsights />
         <footer className="fixed bottom-0 w-full">
           <div className="max-w-5xl mx-auto px-6 py-5 flex items-center justify-center">
             <p className="text-xs tracking-wide text-foreground/40">
